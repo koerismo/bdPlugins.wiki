@@ -1,4 +1,4 @@
 # Koerismo's BandagedBetterDiscord Plugin Library
 
 ### Index
-* [ServerThemes Server Owner's Guide](/ServerThemes)
+* [ServerThemes Server Owner's Guide](ServerThemes)
