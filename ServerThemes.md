@@ -1,4 +1,14 @@
-# ServerThemes Server Owner's Guide
+# ServerThemes Guide
+
+## How to install the plugin
+### Step 1
+Download the [latest version](https://raw.githubusercontent.com/koerismo/bdPlugins/main/plugins/ServerThemes.plugin.js) of the plugin.
+### Step 2
+Move the plugin into your BetterDiscord plugins folder. (You can click the "Open Plugins Folder" button in the plugins tab to access it easily.)
+### Step 3
+Enable the plugin.
+### That's all!
+The plugin has been installed.
 
 ## How to add a custom theme to your server
 
