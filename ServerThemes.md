@@ -18,7 +18,7 @@ The plugin has been installed.
 **Pick some colours.** Pick however many colours you plan to modify. Usually, it is best if these colours are similar to those of the default discord theme.
 ### Step 3
 **Set `info-bdtheme` channel topic.** The topic of the `info-bdtheme` channel should be a JSON-formatted dictionary containing one or more of these keys:
-```
+```json
 // Text
 '--text-normal',
 '--text-normal',
