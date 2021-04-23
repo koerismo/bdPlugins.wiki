@@ -4,7 +4,7 @@
 ### Step 1
 Download the [latest version](https://raw.githubusercontent.com/koerismo/bdPlugins/main/plugins/ServerThemes.plugin.js) of the plugin.
 ### Step 2
-Download [ZeresPluginLibrary](https://github.com/rauenzi/BDPluginLibrary) and [BDFDB](https://github.com/mwittrien/BetterDiscordAddons/tree/master/Library). These libraries are necessary for ServerThemes to function!
+Download [ZeresPluginLibrary](https://github.com/rauenzi/BDPluginLibrary/blob/master/release/0PluginLibrary.plugin.js) and [BDFDB](https://github.com/mwittrien/BetterDiscordAddons/tree/master/Library). These libraries are necessary for ServerThemes to function!
 ### Step 3
 Move all the plugins into your BetterDiscord plugins folder. (You can click the "Open Plugins Folder" button in the plugins tab to access it easily.)
 ### Step 4
