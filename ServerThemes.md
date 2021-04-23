@@ -19,15 +19,18 @@ The plugin has been installed.
 ### Step 3
 **Set `info-bdtheme` channel topic.** The topic of the `info-bdtheme` channel should be a JSON-formatted dictionary containing one or more of these keys:
 ```
+// Text
 '--text-normal',
 '--text-normal',
 '--text-muted',
 '--text-link',
 '--channels-default',
+// Clickable things
 '--interactive-normal',
 '--interactive-hover',
 '--interactive-active',
 '--interactive-muted',
+// Backgrounds
 '--background-primary',
 '--background-secondary',
 '--background-secondary-alt',
@@ -35,9 +38,14 @@ The plugin has been installed.
 '--background-accent',
 '--background-floating',
 '--channeltextarea-background',
+// Scrollbar
 '--scrollbar-auto-track',
 '--scrollbar-auto-thumb',
-'--header-image'
+// Bar at top of screen
+'--topbar-background-color',
+'--topbar-background-image',
+'--topbar-primary',
+'--topbar-secondary'
 ```
 Example:
 ```json
